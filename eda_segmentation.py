@@ -21,7 +21,7 @@ print("Libraries imported successfully!")
 # SECTION 1: DATA LOADING & OVERVIEW FROM MYSQL
 # =========================================================================
 # Connecting to MySQL database (Update your password if needed)
-engine = create_engine("mysql+pymysql://root:your_password@localhost/olist_ecommerce")
+engine = create_engine("mysql+pymysql://root:Yabu%40123@localhost/olist_ecommerce")
 
 print("Loading data from MySQL database...")
 orders_df = pd.read_sql("SELECT * FROM orders WHERE order_status = 'delivered'", engine)
