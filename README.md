@@ -29,3 +29,11 @@ This end-to-end data analytics project explores the Brazilian E-Commerce Public 
 - `analysis.sql` - Advanced SQL script containing business queries.
 - `eda_segmentation.py` - Python script for RFM calculations and K-Means clustering.
 - `customer_rfm_segments.csv` - The output data of segmented customers.
+- <img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/9dd42be2-eaaa-4cf4-8e59-2515b7e935d7" />
+<img width="536" height="628" alt="image" src="https://github.com/user-attachments/assets/d52012d4-fdc6-46f5-a899-d2550df210a1" />
+<img width="587" height="628" alt="image" src="https://github.com/user-attachments/assets/f8da2f26-b0ce-4429-9634-1df6f477d1f7" />
+<img width="442" height="350" alt="image" src="https://github.com/user-attachments/assets/26f2f3f7-ef92-4d71-b512-397c6f87ae13" />
+<img width="377" height="320" alt="image" src="https://github.com/user-attachments/assets/d3079d39-e52a-4591-a011-5500cc67459a" />
+
+
+
